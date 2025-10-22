@@ -3,7 +3,7 @@
 Dự án mô phỏng sàn thương mại điện tử giáo dục, nơi người dùng có thể tìm kiếm, lọc, xem chi tiết và yêu thích các khóa học hoặc tài liệu học tập.
 
 ## 🚀 Demo
-- Live demo: [https://vite-project-tuongroth-tuongroths-projects.vercel.app/](https://vite-project-tuongroth-tuongroths-projects.vercel.app/)
+- Live demo: https://vite-project-tuongroth-tuongroths-projects.vercel.app/
 
 ## 🖼️ Screenshot
 | Trang chủ | Gợi ý AI | Yêu thích |
@@ -31,5 +31,5 @@ Dự án được thực hiện dựa trên video hướng dẫn từ YouTube:
 [Responsive React E-commerce Website](https://www.youtube.com/watch?v=KTjcGMYFrXM&t=3680s)  
 Mình tự code lại toàn bộ và chỉnh sửa giao diện, dữ liệu phù hợp với chủ đề giáo dục và yêu cầu bài test.
 
-Made by TngRoth ❤️ - 15.7.2025
+
 
